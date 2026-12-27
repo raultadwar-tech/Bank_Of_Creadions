@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "collection": "Artworks élite Xmas Tycoon",
+  "deblocage": "100 % des objectifs des 3 mandats en un mandat et demi",
+  "artworks": [
+    {
+      "id": "01-chambre-des-jumeaux",
+      "titre": "La Chambre des Jumeaux",
+      "fichier": "artworks/01-chambre-des-jumeaux.webp",
+      "vignette": "vignettes/01-chambre-des-jumeaux.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 1021230,
+      "vignette_octets": 26790,
+      "sha256": "8515711bc2d1cebdd5c1e595406b06c37e0d83c09f0fba2e546eb8ed32ccfe21"
+    },
+    {
+      "id": "02-antichambre-des-miracles",
+      "titre": "L'Antichambre des Miracles",
+      "fichier": "artworks/02-antichambre-des-miracles.webp",
+      "vignette": "vignettes/02-antichambre-des-miracles.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 1027742,
+      "vignette_octets": 25430,
+      "sha256": "e807b51494481653f2e80ab834755f536f97c8b88944121cf74ed4826e053a3c"
+    },
+    {
+      "id": "03-sac-source",
+      "titre": "Le Sac-Source",
+      "fichier": "artworks/03-sac-source.webp",
+      "vignette": "vignettes/03-sac-source.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 995872,
+      "vignette_octets": 26270,
+      "sha256": "d1d329202ccae180f62991e6b774eea39cd4c159ca857e8be5fc34ca3cbe0e47"
+    },
+    {
+      "id": "04-instances-eclat",
+      "titre": "Les instances-éclat",
+      "fichier": "artworks/04-instances-eclat.webp",
+      "vignette": "vignettes/04-instances-eclat.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 1040128,
+      "vignette_octets": 25762,
+      "sha256": "ea82f947de8bd127aa0e22a2f23372aefebb2e70f96dda746e5341f4dc377cb0"
+    },
+    {
+      "id": "05-bois-radiateurs-sic",
+      "titre": "Les bois-radiateurs SiC",
+      "fichier": "artworks/05-bois-radiateurs-sic.webp",
+      "vignette": "vignettes/05-bois-radiateurs-sic.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 934454,
+      "vignette_octets": 23192,
+      "sha256": "0cbd473fff8b6690493438eb2bb23b6a6cb1109feb5c32a3e73772d229252aae"
+    },
+    {
+      "id": "06-bouclier-boreal",
+      "titre": "Le Bouclier boréal",
+      "fichier": "artworks/06-bouclier-boreal.webp",
+      "vignette": "vignettes/06-bouclier-boreal.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 1018216,
+      "vignette_octets": 24502,
+      "sha256": "589afccbadabab76cde9156bdb75fece133ea308cb835692dd52bc6727e01ca4"
+    },
+    {
+      "id": "07-sage-global",
+      "titre": "SAGE Global, le bunker sous la neige",
+      "fichier": "artworks/07-sage-global.webp",
+      "vignette": "vignettes/07-sage-global.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 953092,
+      "vignette_octets": 22370,
+      "sha256": "a31740d91043c2fa601a872e78dd7f18a2328639345b3705a62829a2795e25a3"
+    },
+    {
+      "id": "08-derniers-foyers-samoa",
+      "titre": "Les Derniers foyers aux îles Samoa",
+      "fichier": "artworks/08-derniers-foyers-samoa.webp",
+      "vignette": "vignettes/08-derniers-foyers-samoa.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 762556,
+      "vignette_octets": 17732,
+      "sha256": "f24209c6757868cafa844b14baaf554e760c675eb32af30e4e81b5fb6e76afde"
+    },
+    {
+      "id": "09-matin-du-25-purge",
+      "titre": "Le Matin du 25 et la purge",
+      "fichier": "artworks/09-matin-du-25-purge.webp",
+      "vignette": "vignettes/09-matin-du-25-purge.webp",
+      "largeur": 1088,
+      "hauteur": 1952,
+      "octets": 959548,
+      "vignette_octets": 17066,
+      "sha256": "95bb4b9179f6d47eaf06d74dcf6be7bb4007ef734a2688967e2ca1dd57e7b829"
+    }
+  ]
+}
